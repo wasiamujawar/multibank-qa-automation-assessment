@@ -1,0 +1,28 @@
+{
+  "name": "multibank-qa-automation",
+  "version": "1.1.0-live-stable",
+  "description": "QA Automation framework for trade.mb.io \u2014 MultiBank trading platform",
+  "scripts": {
+    "test": "playwright test --project=chromium --project=firefox --project=\"Mobile Chrome\"",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project='Mobile Chrome'",
+    "test:report": "playwright show-report",
+    "test:ci": "playwright test --reporter=html,junit,github",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext .ts",
+    "install:browsers": "playwright install chromium firefox",
+    "test:all": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.12.0",
+    "typescript": "^5.4.0",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/parser": "^7.6.0",
+    "@typescript-eslint/eslint-plugin": "^7.6.0"
+  }
+}
