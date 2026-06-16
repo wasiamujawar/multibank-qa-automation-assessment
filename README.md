@@ -235,13 +235,17 @@ For the assessment submission, include screenshots showing:
 
 ## CI configuration
 
-GitHub Actions workflow is available at:
+GitHub Actions was considered as an optional bonus item. Since the target application is a live public trading platform, CI environments can behave differently due to network, browser, region, or bot-protection constraints.
+
+For this submission, the suite has been validated through stable local cross-browser execution across Chromium, Firefox, and Mobile Chrome.
+
+Latest local execution result:
 
 ```text
-.github/workflows/playwright.yml
-```
+132 passed
+0 failed
+0 skipped
 
-The workflow installs dependencies, installs Playwright browsers, runs the test suite, and uploads the Playwright report as an artifact.
 
 ---
 
